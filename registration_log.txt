@@ -1,0 +1,5 @@
+[2025-12-13 11:06:38] SUCCESS - kushall@gmail.com registered
+[2025-12-13 11:12:44] FAILED - invalid domain 
+[2025-12-13 11:12:57] SUCCESS - kushal@gmail.com registered
+[2025-12-16 18:08:38] SUCCESS - kushal@gmail.com registered
+[2025-12-16 18:09:04] FAILED - duplicate email kushal@gmail.com
